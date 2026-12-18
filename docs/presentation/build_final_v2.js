@@ -107,22 +107,13 @@ function next(s, note) { N += 1; NOTES.push(note); if (KEY.has(N)) keyMark(s); r
 pres.addSection({ title: "표지" });
 {
   const s = pres.addSlide({ masterName: "COVER", sectionTitle: "표지" });
-  s.addText("강화학습 개인 프로젝트 · 최종 보고", { x: 0.9, y: 0.7, w: 11, h: 0.45, fontSize: 18, color: "9FC3F5", margin: 0, isTextBox: true });
-  s.addText("마인크래프트 화면을 보고 나무 캐기를 배운 AI가,\n엔더 드래곤에 도전했습니다", { x: 0.9, y: 1.15, w: 11.8, h: 1.5, fontSize: 34, bold: true, color: WHITE, margin: 0, isTextBox: true });
-  const cards = [
-    ["나무 캐기 (PPO 학습)", "30 / 30판 성공", "같은 조건 평가 · 무작위 행동 0판 · 공격만 3판"],
-    ["드래곤 · 보스전 전용 세이브", "처치 1회", "12-18 12:18 · 장비 지급 · 미리 작성한 규칙(스크립트)이 조종"],
-    ["드래곤 · 생존 월드 이어하기", `엔더 진주 ${A_PEARLS}/11`, `네더 · 블레이즈 막대 7 · 엔드 미도달 (${A_TIME} 기준)`],
-  ];
-  cards.forEach(([t, n, d], i) => {
-    const x = 0.9 + i * 3.95;
-    s.addShape(pres.shapes.ROUNDED_RECTANGLE, { x, y: 3.0, w: 3.7, h: 2.3, fill: { color: "2C3A7A" }, line: { color: "2C3A7A" }, rectRadius: 0.08 });
-    s.addText(t, { x: x + 0.25, y: 3.12, w: 3.3, h: 0.4, fontSize: 14, color: "9FC3F5", margin: 0, isTextBox: true });
-    s.addText(n, { x: x + 0.25, y: 3.55, w: 3.3, h: 0.8, fontSize: 30, bold: true, color: WHITE, margin: 0, isTextBox: true });
-    s.addText(d, { x: x + 0.25, y: 4.4, w: 3.3, h: 0.8, fontSize: 12.5, color: "DCE6F7", margin: 0, valign: "top", isTextBox: true });
-  });
-  if (process.env.DECK_PRESENTER) s.addText(process.env.DECK_PRESENTER, { x: 0.9, y: 5.85, w: 7, h: 0.4, fontSize: 16, color: WHITE, margin: 0, isTextBox: true });
-  s.addText("2026.12  ·  github.com/susie1214/minecraft-rl", { x: 0.9, y: 6.4, w: 7, h: 0.4, fontSize: 13, color: "9FC3F5", margin: 0, isTextBox: true });
+  // user 12-18: the original cover (build_final_deck.js) reads better; results at a glance stay on slide 2
+  s.addText("강화학습 개인 프로젝트 · 최종 보고", { x: 0.9, y: 1.5, w: 11, h: 0.5, fontSize: 20, color: "9FC3F5", margin: 0, isTextBox: true });
+  s.addText("마인크래프트 강화학습 에이전트", { x: 0.9, y: 2.05, w: 11.8, h: 1.0, fontSize: 42, bold: true, color: WHITE, margin: 0, isTextBox: true });
+  s.addText("화면을 보고 키보드·마우스로 움직이는 에이전트: PPO로 기술을 배우고, 엔더 드래곤을 향해 네더 요새까지", { x: 0.9, y: 3.15, w: 11.5, h: 0.9, fontSize: 19, color: "DCE6F7", margin: 0, isTextBox: true });
+  shot(s, "progress_r10_blaze.png", 8.6, 4.35, 3.9);
+  if (process.env.DECK_PRESENTER) s.addText(process.env.DECK_PRESENTER, { x: 0.9, y: 5.9, w: 7, h: 0.4, fontSize: 16, color: WHITE, margin: 0, isTextBox: true });
+  s.addText("2026.12  ·  github.com/susie1214/minecraft-rl", { x: 0.9, y: 6.35, w: 7, h: 0.4, fontSize: 13, color: "9FC3F5", margin: 0, isTextBox: true });
   next(s, "안녕하세요. 저는 마인크래프트 게임 화면을 보고 키보드와 마우스로 움직이는 AI를 만들었어요. " +
     "AI는 연습을 해서 나무 캐기를 배웠고, 같은 시험 30번을 모두 성공했어요. 그다음 목표는 게임의 마지막 보스인 엔더 드래곤이었어요. " +
     `드래곤 전투만 따로 준비한 세이브에서는 드래곤을 한 번 잡았고, 처음부터 이어서 하는 생존 월드에서는 엔더 진주를 ${A_PEARLS}개 모은 데까지 왔어요.`);
