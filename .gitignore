@@ -17,6 +17,8 @@ server.properties
 results/**/*.mp4
 !results/endB/B5d_highlight.mp4
 !results/endB/B5d_kill_clip.mp4
+!results/videos/wood_ppo_vs_random.mp4
+!results/videos/dragon_B5d_kill.mp4
 results/runA/
 results/endB/STOP_RECORDING
 docs/presentation/interim/

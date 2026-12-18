@@ -374,6 +374,11 @@ def hunt(bot, mob, item, want, budget=1800, shot=None):
                 q = nearest(bot, mob, 40)
                 if q is not None and math.dist(q, bot.pos()) < 4.0:
                     break
+                # run 219: one look, then 8 s of waiting while it walked off: 18 times "it did not come".
+                # The stare only counts while the crosshair is on its eyes, so keep aiming as it moves
+                if q is not None:
+                    yaw, pitch, _ = bot.angles_to(q[0], q[1] + 2.55, q[2])
+                    bot.look(yaw, pitch, tol=1, tries=2)
             q = nearest(bot, mob, 40)
             if q is None or math.dist(q, bot.pos()) >= 4.5:
                 LOOK_TICK[0] += 1
@@ -389,7 +394,7 @@ def hunt(bot, mob, item, want, budget=1800, shot=None):
                         except (Stuck, NoTool) as e:
                             print(f"hunt: stairs to the enderman: {e}", flush=True)
                             wander(bot)
-                    elif math.dist(m, bot.pos()) <= 7:
+                    elif math.dist(m, bot.pos()) <= 10:   # run 220: "7 off" (7.x) six times, neither branch closed in
                         # run 205: one stood 5 off for minutes (a ledge it would not leave): step in and hit it
                         if attack(bot, mob, timeout=12, chase=True):
                             kills += 1

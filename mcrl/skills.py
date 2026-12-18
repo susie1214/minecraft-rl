@@ -950,11 +950,16 @@ def drop_junk(bot, min_free=6):
     if free >= min_free:
         return 0
     seen, drop = {}, []
+    # run 218: with no stone or iron the wooden pickaxe is the only pickaxe; throwing it away left "no pickaxe"
+    better_pick = any(v[0] in ("stone_pickaxe", "iron_pickaxe", "diamond_pickaxe", "netherite_pickaxe")
+                      for v in inv.values())
     for s in sorted(inv, key=lambda k: -k):
         if s >= 36:
             continue
         name = inv[s][0]
         junk = name in JUNK or any(w in name for w in ("tuff", "copper", "_bricks", "polished_"))
+        if name == "wooden_pickaxe" and not better_pick:
+            junk = False
         if name in KEEP:
             seen[name] = seen.get(name, 0) + 1
             junk = seen[name] > KEEP[name]
