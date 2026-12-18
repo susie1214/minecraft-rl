@@ -57,7 +57,9 @@ def write(name, parts):
             n += 1
     vw.release()
     out = os.path.join(OUT, name + ".mp4")
-    subprocess.run([ffmpeg(), "-y", "-loglevel", "error", "-i", tmp, "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "26",
+    subprocess.run([ffmpeg(), "-y", "-loglevel", "error", "-i", tmp, "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf",
+                    # dragon video at crf 30, slow: the deck must stay under the 10 MB mail attachment limit
+                    "30" if name.startswith("dragon") else "26", "-preset", "slow" if name.startswith("dragon") else "medium",
                     "-movflags", "+faststart", out], check=True)
     os.remove(tmp)
     print(out, f"{n / FPS:.1f} s", os.path.getsize(out) // 1024, "KB")
