@@ -1,0 +1,17 @@
+{
+ "ppo": {
+  "success": 30,
+  "episodes": 30,
+  "mean_steps_success": 15.3
+ },
+ "random": {
+  "success": 1,
+  "episodes": 30,
+  "mean_steps_success": 38.0
+ },
+ "always_attack": {
+  "success": 3,
+  "episodes": 30,
+  "mean_steps_success": 6.666666666666667
+ }
+}

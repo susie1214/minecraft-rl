@@ -1,0 +1,32 @@
+{
+ "player": "yfggfrhgfh",
+ "capture_fps_84px": 98.8,
+ "reset_seconds": 0.005,
+ "camera": {
+  "tries": 1,
+  "before": [
+   -180.0,
+   0.0
+  ],
+  "after_dx300": [
+   -135.0,
+   0.0
+  ],
+  "after_return": [
+   -180.0,
+   0.0
+  ],
+  "degrees_per_300px": 45.0,
+  "turns": true
+ },
+ "attack": {
+  "logs_before": 0,
+  "logs_after": 1,
+  "collected": true,
+  "rotation_after": [
+   -180.0,
+   0.0
+  ]
+ },
+ "passed": true
+}

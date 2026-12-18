@@ -1,0 +1,22 @@
+__pycache__/
+*.pyc
+.venv/
+runs/
+*.out
+*.log
+dpo_out/
+node_modules/
+server/*
+server_pixel/*
+tools/
+# local servers, worlds and the RCON password they hold
+server_world/
+server_endtest/
+server.properties
+# raw screen recordings and run outputs (kept locally, see README "큰 파일")
+results/**/*.mp4
+!results/endB/B5d_highlight.mp4
+!results/endB/B5d_kill_clip.mp4
+results/runA/
+results/endB/STOP_RECORDING
+docs/presentation/interim/

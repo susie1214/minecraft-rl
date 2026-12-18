@@ -1,0 +1,22 @@
+{"episode": 0, "step": 150, "success": false, "length": 150, "return": -0.15, "minutes": 0.6}
+{"episode": 1, "step": 300, "success": false, "length": 150, "return": -0.15, "minutes": 1.1}
+{"episode": 2, "step": 450, "success": false, "length": 150, "return": -0.15, "minutes": 1.7}
+{"update_at_step": 512, "success_last50": 0.0, "len_last50": 150.0, "update_seconds": 0.51, "minutes": 1.9}
+{"episode": 3, "step": 662, "success": false, "length": 150, "return": -0.15, "minutes": 2.5}
+{"episode": 4, "step": 812, "success": false, "length": 150, "return": -0.15, "minutes": 3.0}
+{"episode": 5, "step": 962, "success": false, "length": 150, "return": -0.15, "minutes": 3.6}
+{"update_at_step": 1024, "success_last50": 0.0, "len_last50": 150.0, "update_seconds": 0.18, "minutes": 3.8}
+{"episode": 6, "step": 1174, "success": false, "length": 150, "return": -0.15, "minutes": 4.4}
+{"episode": 7, "step": 1324, "success": false, "length": 150, "return": -0.15, "minutes": 5.0}
+{"episode": 8, "step": 1474, "success": false, "length": 150, "return": -0.15, "minutes": 5.5}
+{"update_at_step": 1536, "success_last50": 0.0, "len_last50": 150.0, "update_seconds": 0.18, "minutes": 5.8}
+{"episode": 9, "step": 1686, "success": false, "length": 150, "return": -0.15, "minutes": 6.3}
+{"episode": 10, "step": 1836, "success": false, "length": 150, "return": -0.15, "minutes": 6.9}
+{"episode": 11, "step": 1986, "success": false, "length": 150, "return": -0.15, "minutes": 7.4}
+{"update_at_step": 2048, "success_last50": 0.0, "len_last50": 150.0, "update_seconds": 0.15, "minutes": 7.7}
+{"episode": 12, "step": 2198, "success": false, "length": 150, "return": -0.15, "minutes": 8.2}
+{"episode": 13, "step": 2348, "success": false, "length": 150, "return": -0.15, "minutes": 8.8}
+{"episode": 14, "step": 2498, "success": false, "length": 150, "return": -0.15, "minutes": 9.4}
+{"update_at_step": 2560, "success_last50": 0.0, "len_last50": 150.0, "update_seconds": 0.2, "minutes": 9.6}
+{"episode": 15, "step": 2710, "success": false, "length": 150, "return": -0.15, "minutes": 10.2}
+{"episode": 16, "step": 2860, "success": false, "length": 150, "return": -0.15, "minutes": 10.7}
